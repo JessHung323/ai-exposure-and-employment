@@ -1,0 +1,32 @@
+{
+  "language_modeling.xlsx": {
+    "url": "https://raw.githubusercontent.com/AIOE-Data/AIOE/main/Language%20Modeling%20AIOE%20and%20AIIE.xlsx",
+    "sha256": "ccdd1fb916dfa404914367eafde7c00b7148ea86f18fe616240bc85cf6131c8b",
+    "bytes": 55714,
+    "retrieved_utc": "2026-11-13T17:24:57.181268+00:00"
+  },
+  "qcew_2022.csv": {
+    "url": "https://data.bls.gov/cew/data/api/2022/a/area/US000.csv",
+    "sha256": "c45cbb64a1b1eef16bfd743510d9d02792ccad82f60e9df202c5daa3e8c5cc18",
+    "bytes": 823163,
+    "retrieved_utc": "2026-11-13T17:24:57.181268+00:00"
+  },
+  "qcew_2025.csv": {
+    "url": "https://data.bls.gov/cew/data/api/2025/a/area/US000.csv",
+    "sha256": "0b5528f70d66a84ff9729691f365c667a09f854f0af3d841bdd660ef3cb01811",
+    "bytes": 841756,
+    "retrieved_utc": "2026-11-13T17:24:57.181268+00:00"
+  },
+  "naics_2022_to_2017.xlsx": {
+    "url": "https://www.census.gov/naics/concordances/2022_to_2017_NAICS.xlsx",
+    "sha256": "76ed2d5bc8cd3443dc86f0c3225b83e6d187f3fc47d4c5696c911a3234f1716f",
+    "bytes": 61577,
+    "retrieved_utc": "2026-11-13T17:24:57.181268+00:00"
+  },
+  "naics_2017_to_2012.xlsx": {
+    "url": "https://www.census.gov/naics/concordances/2017_to_2012_NAICS.xlsx",
+    "sha256": "cc2f10ce185c8dbc2c0d6bd0b4f7965cc5ca90fc951c1d5c1e1dee04f026b0dc",
+    "bytes": 60189,
+    "retrieved_utc": "2026-11-13T17:24:57.181268+00:00"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "eligible_states": 35,
+  "same_state_sample": true,
+  "equal_state_mean_gap_logpoints": -14.719907586755042,
+  "old_mean_gap_logpoints": -14.697970811949254,
+  "negative_gap_states": 34,
+  "mean_young_growth_pct": -38.57705799503329,
+  "mean_older_growth_pct": -28.94067764183439,
+  "maximum_state_gap_revision_logpoints": 1.7987575038352084,
+  "largest_revised_state": "Colorado",
+  "fresh_mean_gap_hc3_se": 1.8269011905187784
+}

@@ -1,0 +1,47 @@
+{
+  "new_hires": {
+    "n_states": 35,
+    "equal_state_mean_gap_logpoints": -14.697970811949252,
+    "approx_95_ci": [
+      -18.44266202266159,
+      -10.953279601236915
+    ],
+    "approx_two_sided_p": 2.7056094113506203e-09,
+    "median_gap_logpoints": -13.171221652486372,
+    "states_with_negative_gap": 34,
+    "mean_young_growth_pct": -38.538600739960145,
+    "mean_older_growth_pct": -28.91473345142261,
+    "mean_ordinary_growth_gap_pp": -9.623867288537534,
+    "pooled_included_state_growth_pct": {
+      "young": -38.70133894926643,
+      "older": -29.041126425678943
+    },
+    "relative_growth_factor_pct": -13.668850454771167
+  },
+  "all_hires": {
+    "n_states": 35,
+    "equal_state_mean_gap_logpoints": -13.596748654621102,
+    "approx_95_ci": [
+      -17.08564850161265,
+      -10.107848807629555
+    ],
+    "approx_two_sided_p": 3.174448382466607e-09,
+    "median_gap_logpoints": -11.504344606672548,
+    "states_with_negative_gap": 34,
+    "mean_young_growth_pct": -36.47356151175491,
+    "mean_older_growth_pct": -27.220646820367453,
+    "mean_ordinary_growth_gap_pp": -9.25291469138745,
+    "pooled_included_state_growth_pct": {
+      "young": -36.13709255357694,
+      "older": -27.12172865455105
+    },
+    "relative_growth_factor_pct": -12.712898792132746
+  },
+  "leave_one_state_out": {
+    "mean_gap_range": [
+      -15.742119656399698,
+      -13.905525894955051
+    ],
+    "largest_upper_95_limit": -10.43013577778066
+  }
+}

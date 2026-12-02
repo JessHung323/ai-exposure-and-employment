@@ -1,0 +1,136 @@
+{
+  "method": "Fresh independent download from the official Census LED Extraction Tool with the original saved request filters",
+  "request_id": "6e246cf063cd4e968d5ebd731af6d542",
+  "download_url": "https://ledextract.ces.census.gov/request/6e246cf063cd4e968d5ebd731af6d542.zip",
+  "retrieved_utc": "2026-12-01T01:28:41.639592+00:00",
+  "fresh_zip_sha256": "458ea3fbd1769dd33d6bc60fbf6169c9212bf98d4770b618d61d53d914a5f331",
+  "original_records": 6960,
+  "fresh_records": 6960,
+  "column_names_match": true,
+  "source_keys_match": true,
+  "release_metadata_identical": false,
+  "differing_fields": 13442,
+  "difference_examples": [
+    {
+      "key": [
+        "04",
+        "5132",
+        "A00",
+        "2019",
+        "1"
+      ],
+      "field": "EarnS",
+      "original": "9492",
+      "fresh": "9490"
+    },
+    {
+      "key": [
+        "04",
+        "5132",
+        "A00",
+        "2019",
+        "1"
+      ],
+      "field": "Emp",
+      "original": "5184",
+      "fresh": "5185"
+    },
+    {
+      "key": [
+        "04",
+        "5132",
+        "A00",
+        "2019",
+        "1"
+      ],
+      "field": "version",
+      "original": "QWI_F AZ 04 2004:1-2025:4 V4.14.0 R2026Q3 qwipu_az_20260804_1638",
+      "fresh": "QWI_F AZ 04 2004:1-2025:4 V4.14.0 R2026Q4 qwipu_az_20261118_1702"
+    },
+    {
+      "key": [
+        "04",
+        "5132",
+        "A00",
+        "2019",
+        "2"
+      ],
+      "field": "version",
+      "original": "QWI_F AZ 04 2004:1-2025:4 V4.14.0 R2026Q3 qwipu_az_20260804_1638",
+      "fresh": "QWI_F AZ 04 2004:1-2025:4 V4.14.0 R2026Q4 qwipu_az_20261118_1702"
+    },
+    {
+      "key": [
+        "04",
+        "5132",
+        "A00",
+        "2019",
+        "3"
+      ],
+      "field": "Emp",
+      "original": "5526",
+      "fresh": "5527"
+    },
+    {
+      "key": [
+        "04",
+        "5132",
+        "A00",
+        "2019",
+        "3"
+      ],
+      "field": "EmpS",
+      "original": "5036",
+      "fresh": "5037"
+    },
+    {
+      "key": [
+        "04",
+        "5132",
+        "A00",
+        "2019",
+        "3"
+      ],
+      "field": "HirA",
+      "original": "892",
+      "fresh": "891"
+    },
+    {
+      "key": [
+        "04",
+        "5132",
+        "A00",
+        "2019",
+        "3"
+      ],
+      "field": "HirN",
+      "original": "866",
+      "fresh": "864"
+    },
+    {
+      "key": [
+        "04",
+        "5132",
+        "A00",
+        "2019",
+        "3"
+      ],
+      "field": "version",
+      "original": "QWI_F AZ 04 2004:1-2025:4 V4.14.0 R2026Q3 qwipu_az_20260804_1638",
+      "fresh": "QWI_F AZ 04 2004:1-2025:4 V4.14.0 R2026Q4 qwipu_az_20261118_1702"
+    },
+    {
+      "key": [
+        "04",
+        "5132",
+        "A00",
+        "2019",
+        "4"
+      ],
+      "field": "EarnS",
+      "original": "9155",
+      "fresh": "9156"
+    }
+  ],
+  "all_records_and_fields_match": false
+}

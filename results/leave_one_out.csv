@@ -1,0 +1,205 @@
+omitted_industry_code,omitted_industry_name,ai_coefficient,hc3_se
+1133,Logging,2.831557605354621,1.5965746420160132
+1151,Support Activities for Crop Production,2.86160322490432,1.6104625492526423
+1152,Support Activities for Animal Production,2.903231913812261,1.5912830827700948
+2111,Oil and Gas Extraction,2.909069130456583,1.5906154411340343
+2121,Coal Mining,2.8891274701677374,1.5981183080264112
+2122,Metal Ore Mining,2.9606427414853203,1.5946207891094106
+2123,Nonmetallic Mineral Mining and Quarrying,2.937131612074543,1.5975580406538696
+2131,Support Activities for Mining,2.923830408452816,1.603915962919258
+2211,"Electric Power Generation, Transmission and Distribution",2.9292746942855032,1.59244521581897
+2212,Natural Gas Distribution,2.906599886711365,1.5913636736511507
+2213,"Water, Sewage and Other Systems",2.9064062670694377,1.5924109611336132
+2361,Residential Building Construction,2.9001701362247228,1.5990971848897937
+2362,Nonresidential Building Construction,2.9749574994501984,1.6001112393651136
+2371,Utility System Construction,3.0020382332917763,1.606208155048647
+2372,Land Subdivision,2.9120086928173,1.5961877960874429
+2373,"Highway, Street, and Bridge Construction",3.0018787576916144,1.6060084838437536
+2379,Other Heavy and Civil Engineering Construction,3.043053795035937,1.5939212551465245
+2381,"Foundation, Structure, and Building Exterior Contractors",2.9279930804256846,1.6188886352927248
+2382,Building Equipment Contractors,2.9668128008273564,1.6078493897442656
+2383,Building Finishing Contractors,2.8881110610234075,1.6114218040178343
+2389,Other Specialty Trade Contractors,2.9761124725758226,1.6097876317915871
+3111,Animal Food Manufacturing,2.922678323173551,1.592329744829014
+3112,Grain and Oilseed Milling,2.926562825497169,1.592109231597457
+3113,Sugar and Confectionery Product Manufacturing,2.9070192725976396,1.5916957975826496
+3114,Fruit and Vegetable Preserving and Specialty Food Manufacturing,2.88463804753367,1.5948994385592516
+3115,Dairy Product Manufacturing,2.91849014531295,1.594439194138126
+3116,Animal Slaughtering and Processing,2.9344646191310124,1.6081253558988289
+3117,Seafood Product Preparation and Packaging,2.9038997397111284,1.5917736669186504
+3118,Bakeries and Tortilla Manufacturing,2.909496180225924,1.593422597578498
+3119,Other Food Manufacturing,2.926316814322134,1.59472818267479
+3121,Beverage Manufacturing,2.8977704585966237,1.5928320265952645
+3122,Tobacco Manufacturing,2.910810424877371,1.5893620592481128
+3131,"Fiber, Yarn, and Thread Mills",2.7899783700216108,1.58787148210443
+3132,Fabric Mills,2.8544385992170738,1.5908103974385115
+3133,Textile and Fabric Finishing and Fabric Coating Mills,2.8977907142668617,1.5910444788555231
+3141,Textile Furnishings Mills,2.8337435458791234,1.5899257732547754
+3149,Other Textile Product Mills,2.886006030467091,1.5911560339951665
+3151,Apparel Knitting Mills,2.861538251665355,1.58861999820454
+3152,Cut and Sew Apparel Manufacturing,2.851194863484769,1.5903293045444722
+3159,Apparel Accessories and Other Apparel Manufacturing,2.8896482551416764,1.5901298259699106
+3161,Leather and Hide Tanning and Finishing,2.891060837704459,1.589030413461566
+3162,Footwear Manufacturing,2.9080192189068357,1.5925710347808786
+3169,Other Leather and Allied Product Manufacturing,2.892449574503803,1.5906420042161311
+3211,Sawmills and Wood Preservation,2.83995692112631,1.597644431893371
+3212,"Veneer, Plywood, and Engineered Wood Product Manufacturing",2.861397913225268,1.594532789749215
+3219,Other Wood Product Manufacturing,2.866662384695056,1.597685405510065
+3221,"Pulp, Paper, and Paperboard Mills",2.8599555589633567,1.5950552309948485
+3222,Converted Paper Product Manufacturing,2.8875386960184515,1.5963727725483037
+3231,Printing and Related Support Activities,2.8864037882635554,1.5920975666816275
+3241,Petroleum and Coal Products Manufacturing,2.9266993872075795,1.5924040268985946
+3254,Pharmaceutical and Medicine Manufacturing,2.9028621391916376,1.5915427790883705
+3261,Plastics Product Manufacturing,2.8585451725112447,1.598445268639986
+3262,Rubber Product Manufacturing,2.8591234422997727,1.5953175938147062
+3311,Iron and Steel Mills and Ferroalloy Manufacturing,2.921802437443439,1.5987940040291952
+3312,Steel Product Manufacturing from Purchased Steel,2.9133351807611385,1.593290479310547
+3313,Alumina and Aluminum Production and Processing,2.888352657405067,1.594015096741666
+3314,Nonferrous Metal (except Aluminum) Production and Processing,2.914326996247532,1.5922818478763598
+3315,Foundries,2.8690668294245953,1.595432208401088
+3327,"Machine Shops; Turned Product; and Screw, Nut, and Bolt Manufacturing",2.8846268059671925,1.5946773002921617
+3328,"Coating, Engraving, Heat Treating, and Allied Activities",2.893684107446397,1.592487137047922
+3333,Commercial and Service Industry Machinery Manufacturing,2.909217369835042,1.593136268189706
+3335,Metalworking Machinery Manufacturing,2.8769587406166295,1.591470838269708
+3336,"Engine, Turbine, and Power Transmission Equipment Manufacturing",2.9043527333006933,1.591653310176785
+3341,Computer and Peripheral Equipment Manufacturing,2.9746331642795507,1.5921444663035644
+3342,Communications Equipment Manufacturing,2.952458883581208,1.6008938136125546
+3343,Audio and Video Equipment Manufacturing,2.9378654602308316,1.6068235768455468
+3344,Semiconductor and Other Electronic Component Manufacturing,2.89969968696028,1.5915099969293522
+3345,"Navigational, Measuring, Electromedical, and Control Instruments Manufacturing",2.9171636404331176,1.5947150190471604
+3346,Manufacturing and Reproducing Magnetic and Optical Media,2.898502039588354,1.590166714830116
+3351,Electric Lighting Equipment Manufacturing,2.970657814469649,1.600313549212795
+3352,Household Appliance Manufacturing,2.9172952312485316,1.5924510873932507
+3353,Electrical Equipment Manufacturing,2.8968921396360967,1.5934822716246406
+3359,Other Electrical Equipment and Component Manufacturing,2.918048397954193,1.5920739751668804
+3361,Motor Vehicle Manufacturing,2.9110586563798275,1.5935126867012115
+3362,Motor Vehicle Body and Trailer Manufacturing,2.8591199482789147,1.5932136998709023
+3363,Motor Vehicle Parts Manufacturing,2.8673111725516196,1.5961336006001547
+3364,Aerospace Product and Parts Manufacturing,2.919369932642615,1.5921774794700114
+3365,Railroad Rolling Stock Manufacturing,2.9204097889482186,1.590324107940376
+3366,Ship and Boat Building,2.8911246758101248,1.5934695667381598
+3369,Other Transportation Equipment Manufacturing,2.902190216627907,1.5916593216581847
+3379,Other Furniture Related Product Manufacturing,2.8812099497934023,1.590371941117046
+3391,Medical Equipment and Supplies Manufacturing,2.8959037329307407,1.5917514077970585
+3399,Other Miscellaneous Manufacturing,2.8982495885752853,1.5919930130319808
+4231,Motor Vehicle and Motor Vehicle Parts and Supplies Merchant Wholesalers,2.899248316778298,1.5920337646892604
+4234,Professional and Commercial Equipment and Supplies Merchant Wholesalers,2.906695345671738,1.5944452012439707
+4238,"Machinery, Equipment, and Supplies Merchant Wholesalers",2.9051111462111296,1.59224243699699
+4243,"Apparel, Piece Goods, and Notions Merchant Wholesalers",2.9434490019199417,1.599006070925865
+4245,Farm Product Raw Material Merchant Wholesalers,2.9060760858652057,1.5915006268354333
+4251,Wholesale Electronic Markets and Agents and Brokers,2.9500654535390862,1.5952312876006476
+4411,Automobile Dealers,2.902000404688948,1.5939765593789736
+4571,Gasoline Stations,2.917435366412304,1.5935565009869428
+4811,Scheduled Air Transportation,2.9508900881539417,1.5942062395006849
+4812,Nonscheduled Air Transportation,2.9217034247209837,1.5905666828348095
+4821,Rail Transportation,2.8775305320155513,1.6014853586305076
+4831,"Deep Sea, Coastal, and Great Lakes Water Transportation",2.9319282827002473,1.5905168298719343
+4832,Inland Water Transportation,2.9427690948048273,1.592728877471908
+4851,Urban Transit Systems,2.886330486005359,1.5956409320280425
+4852,Interurban and Rural Bus Transportation,2.8889364477365533,1.6040440891763856
+4853,Taxi and Limousine Service,1.5038152039463892,0.7614702682565992
+4854,School and Employee Bus Transportation,2.875384928064025,1.598410881716661
+4855,Charter Bus Industry,2.8810614262656857,1.6026441855072544
+4859,Other Transit and Ground Passenger Transportation,2.833353965986861,1.6159572077809723
+4861,Pipeline Transportation of Crude Oil,2.938886134673824,1.589812892106505
+4862,Pipeline Transportation of Natural Gas,2.9733592046004067,1.5893675696517016
+4869,Other Pipeline Transportation,2.874920815247316,1.5874715464599884
+4871,"Scenic and Sightseeing Transportation, Land",2.9355660973172935,1.6244524730759915
+4872,"Scenic and Sightseeing Transportation, Water",2.9042055690337447,1.5945066531151413
+4879,"Scenic and Sightseeing Transportation, Other",2.9407354304674844,1.6083255675033337
+4881,Support Activities for Air Transportation,2.9179449586056085,1.592207048651004
+4882,Support Activities for Rail Transportation,3.010693234575133,1.5930276248908075
+4883,Support Activities for Water Transportation,2.912118267357569,1.6039513254494335
+4884,Support Activities for Road Transportation,2.898128357528229,1.5946158455300052
+4885,Freight Transportation Arrangement,2.941428250164015,1.599495308035751
+4889,Other Support Activities for Transportation,2.9015292882533688,1.5910847764041545
+4911,Postal Service (federal government),2.8988098997776555,1.5914201278225977
+4921,Couriers and Express Delivery Services,2.892373807897767,1.605874288777279
+4922,Local Messengers and Local Delivery,2.953552102163335,1.596463321271797
+4931,Warehousing and Storage,2.8884607080910256,1.616477089065113
+5121,Motion Picture and Video Industries,2.9210791141137817,1.59262241078383
+5122,Sound Recording Industries,2.938338363671859,1.6199107662608927
+5132,Software Publishers,2.916172787084682,1.6042909056550063
+5182,"Data Processing, Hosting, and Related Services",2.9095085446805595,1.6036716529638804
+5211,Monetary Authorities-Central Bank,2.985201862945724,1.6242034678598256
+5222,Nondepository Credit Intermediation,3.088900966478819,1.6063751358681042
+5241,Insurance Carriers,2.9686897505691228,1.6107588183285313
+5242,"Agencies, Brokerages, and Other Insurance Related Activities",2.9092149725334786,1.6178356865150487
+5251,Insurance and Employee Benefit Funds,2.5968758244800147,1.6347754368486511
+5259,Other Investment Pools and Funds,2.763452671307495,1.6251332305117594
+5321,Automotive Equipment Rental and Leasing,2.9024649055399347,1.592694855409962
+5331,Lessors of Nonfinancial Intangible Assets (except Copyrighted Works),2.979507920728703,1.635290432830878
+5411,Legal Services,2.936951360004903,1.6165775210768725
+5412,"Accounting, Tax Preparation, Bookkeeping, and Payroll Services",2.9638799310402946,1.6127820769109895
+5413,"Architectural, Engineering, and Related Services",2.8978085608663906,1.5947014411071043
+5414,Specialized Design Services,2.9460350605715986,1.6048577009720393
+5415,Computer Systems Design and Related Services,2.9419615241427337,1.5989232883769506
+5416,"Management, Scientific, and Technical Consulting Services",2.9260023018295733,1.6028568720413408
+5417,Scientific Research and Development Services,2.903419937312181,1.5966036988900345
+5418,"Advertising, Public Relations, and Related Services",2.9432670532634515,1.601358531051048
+5419,"Other Professional, Scientific, and Technical Services",2.9041537971746965,1.5950578712868684
+5511,Management of Companies and Enterprises,2.9066046414714775,1.596888491762278
+5611,Office Administrative Services,2.9151682809938495,1.6100650286923344
+5612,Facilities Support Services,2.943092730878931,1.5926827241779582
+5613,Employment Services,2.805803897283665,1.5979180749267377
+5614,Business Support Services,3.1892062761065474,1.5985560341649805
+5615,Travel Arrangement and Reservation Services,2.9177101065823585,1.6253387538236856
+5616,Investigation and Security Services,2.9074214025987195,1.5929360118524405
+5617,Services to Buildings and Dwellings,2.919572928640577,1.6160074452181157
+5619,Other Support Services,2.8974467101741683,1.5922807612883445
+5621,Waste Collection,2.967094297877681,1.6021769784554147
+5622,Waste Treatment and Disposal,2.9534671735094906,1.5942377628713464
+5629,Remediation and Other Waste Management Services,2.934546875080259,1.594273559689541
+6111,Elementary and Secondary Schools,2.90473901475446,1.6143554548870584
+6112,Junior Colleges,3.1510995974006613,1.6455108161292895
+6113,"Colleges, Universities, and Professional Schools",2.9311149122198006,1.608639927299274
+6114,Business Schools and Computer and Management Training,2.9864214447016217,1.631417429487476
+6115,Technical and Trade Schools,2.8737133362372043,1.6161110297056065
+6116,Other Schools and Instruction,2.8573764285458343,1.6196677935549857
+6117,Educational Support Services,2.8906470827399597,1.6301234672856113
+6211,Offices of Physicians,2.9007349794004607,1.5934768028453552
+6212,Offices of Dentists,2.907284020762927,1.593970897270804
+6213,Offices of Other Health Practitioners,2.8325042583366584,1.5982232683374458
+6214,Outpatient Care Centers,2.872841842713856,1.5977648260365864
+6215,Medical and Diagnostic Laboratories,2.925937498769138,1.5965410905761743
+6216,Home Health Care Services,2.8548067258963563,1.5992156983381949
+6219,Other Ambulatory Health Care Services,2.881529641999873,1.600948968797646
+6221,General Medical and Surgical Hospitals,2.9026044012943313,1.5923461080983314
+6222,Psychiatric and Substance Abuse Hospitals,2.8936701136882537,1.6044698167275568
+6223,Specialty (except Psychiatric and Substance Abuse) Hospitals,2.871108566574802,1.5982133408698933
+6231,Nursing Care Facilities (Skilled Nursing Facilities),2.8977551642543653,1.5922173519921208
+6232,"Residential Intellectual and Developmental Disability, Mental Health, and Substance Abuse Facilities",2.863139376336981,1.607552150119107
+6233,Continuing Care Retirement Communities and Assisted Living Facilities for the Elderly,2.8969951915889363,1.5922792441224125
+6239,Other Residential Care Facilities,2.904555083967826,1.6147992221531782
+6241,Individual and Family Services,2.788290301913504,1.60570507883409
+6242,"Community Food and Housing, and Emergency and Other Relief Services",2.871223068200907,1.6111533025919793
+6243,Vocational Rehabilitation Services,2.9375293057186584,1.604206453846062
+6244,Child Day Care Services,2.892185009447914,1.5986734473847937
+7111,Performing Arts Companies,2.89244376865899,1.6006468050669254
+7112,Spectator Sports,3.0090524222818846,1.5896671602826389
+7113,"Promoters of Performing Arts, Sports, and Similar Events",2.8739194273459594,1.59405784970955
+7114,"Agents and Managers for Artists, Athletes, Entertainers, and Other Public Figures",2.9634250794184447,1.6388308453136813
+7115,"Independent Artists, Writers, and Performers",2.9028309878527296,1.5940498490259123
+7121,"Museums, Historical Sites, and Similar Institutions",2.866996485617988,1.6041165376691393
+7131,Amusement Parks and Arcades,2.8858926614924463,1.594490169682952
+7132,Gambling Industries,2.870508788444223,1.595424688370921
+7139,Other Amusement and Recreation Industries,2.9036010501520524,1.592134620668988
+7211,Traveler Accommodation,2.9107731783526707,1.5941489778461455
+7212,RV (Recreational Vehicle) Parks and Recreational Camps,2.9022259809889297,1.599269178482729
+7213,Rooming and Boarding Houses,2.923209540373842,1.5979001370856167
+7223,Special Food Services,2.926761489070831,1.5928410566202371
+7224,Drinking Places (Alcoholic Beverages),2.9074863309656953,1.5927274980584711
+7225,Restaurants and Other Eating Places,2.894577921028876,1.5987538813062554
+8111,Automotive Repair and Maintenance,2.922936677290981,1.6020320825458048
+8112,Electronic and Precision Equipment Repair and Maintenance,2.903597956029693,1.5922101800419146
+8113,Commercial and Industrial Machinery and Equipment (except Automotive and Electronic) Repair and Maintenance,2.946545426928429,1.5958919722065288
+8114,Personal and Household Goods Repair and Maintenance,2.895230205870064,1.5916812915089904
+8121,Personal Care Services,2.9045811568431805,1.592655584797404
+8122,Death Care Services,2.918789915253651,1.594790001727176
+8123,Drycleaning and Laundry Services,2.903432682118968,1.593840786636164
+8129,Other Personal Services,2.908276062228838,1.59228777352888
+8131,Religious Organizations,2.940350844881959,1.6246846570707087
+8132,Grantmaking and Giving Services,2.903387575263348,1.627818611387566
+8133,Social Advocacy Organizations,2.909300025918917,1.6153098905629957
+8134,Civic and Social Organizations,2.8754316495846513,1.5978620921748845
+8139,"Business, Professional, Labor, Political, and Similar Organizations",2.947465423314455,1.6097417208820646

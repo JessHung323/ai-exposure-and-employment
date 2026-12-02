@@ -1,0 +1,25 @@
+{
+  "n": 199,
+  "listed_issue_codes": [
+    "4821",
+    "4853",
+    "3341",
+    "5511",
+    "5211",
+    "5221"
+  ],
+  "excluded_industry_codes": [
+    "3341",
+    "4821",
+    "4853",
+    "5211",
+    "5511"
+  ],
+  "ai_coefficient": 1.598875905182864,
+  "hc3_se": 0.7791529763293811,
+  "approx_95_ci": [
+    0.062227248708193406,
+    3.135524561657535
+  ],
+  "selection": "all documented coverage/recoding concerns in data/source_issues.csv; exploratory"
+}

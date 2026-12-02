@@ -1,0 +1,400 @@
+{
+  "scope": "Independent official-source re-extraction plus internal source-to-analysis reproduction; not a certification of underlying administrative-record accuracy",
+  "archive_integrity": "pass",
+  "matches_original_recorded_sha256": true,
+  "source_records": 6960,
+  "duplicate_source_keys": 0,
+  "source_filters": "pass",
+  "release_metadata_lines": 50,
+  "independently_reproduced_eligible_states": 35,
+  "excluded_requested_states": 15,
+  "numeric_field_comparisons": 560,
+  "maximum_absolute_numeric_difference": 0.0,
+  "all_numeric_comparisons_passed": true,
+  "california_spot_check": {
+    "young_2022": 17699.0,
+    "young_2024": 10288.0,
+    "older_2022": 83361.0,
+    "older_2024": 60728.0,
+    "hiring_growth_gap_logpoints": -22.57542759334884
+  },
+  "external_reextraction_comparison": {
+    "method": "Fresh independent download from the official Census LED Extraction Tool with the original saved request filters",
+    "request_id": "6e246cf063cd4e968d5ebd731af6d542",
+    "download_url": "https://ledextract.ces.census.gov/request/6e246cf063cd4e968d5ebd731af6d542.zip",
+    "retrieved_utc": "2026-12-01T01:28:41.639592+00:00",
+    "fresh_zip_sha256": "458ea3fbd1769dd33d6bc60fbf6169c9212bf98d4770b618d61d53d914a5f331",
+    "original_records": 6960,
+    "fresh_records": 6960,
+    "column_names_match": true,
+    "source_keys_match": true,
+    "release_metadata_identical": false,
+    "differing_fields": 13442,
+    "difference_examples": [
+      {
+        "key": [
+          "04",
+          "5132",
+          "A00",
+          "2019",
+          "1"
+        ],
+        "field": "EarnS",
+        "original": "9492",
+        "fresh": "9490"
+      },
+      {
+        "key": [
+          "04",
+          "5132",
+          "A00",
+          "2019",
+          "1"
+        ],
+        "field": "Emp",
+        "original": "5184",
+        "fresh": "5185"
+      },
+      {
+        "key": [
+          "04",
+          "5132",
+          "A00",
+          "2019",
+          "1"
+        ],
+        "field": "version",
+        "original": "QWI_F AZ 04 2004:1-2025:4 V4.14.0 R2026Q3 qwipu_az_20260804_1638",
+        "fresh": "QWI_F AZ 04 2004:1-2025:4 V4.14.0 R2026Q4 qwipu_az_20261118_1702"
+      },
+      {
+        "key": [
+          "04",
+          "5132",
+          "A00",
+          "2019",
+          "2"
+        ],
+        "field": "version",
+        "original": "QWI_F AZ 04 2004:1-2025:4 V4.14.0 R2026Q3 qwipu_az_20260804_1638",
+        "fresh": "QWI_F AZ 04 2004:1-2025:4 V4.14.0 R2026Q4 qwipu_az_20261118_1702"
+      },
+      {
+        "key": [
+          "04",
+          "5132",
+          "A00",
+          "2019",
+          "3"
+        ],
+        "field": "Emp",
+        "original": "5526",
+        "fresh": "5527"
+      },
+      {
+        "key": [
+          "04",
+          "5132",
+          "A00",
+          "2019",
+          "3"
+        ],
+        "field": "EmpS",
+        "original": "5036",
+        "fresh": "5037"
+      },
+      {
+        "key": [
+          "04",
+          "5132",
+          "A00",
+          "2019",
+          "3"
+        ],
+        "field": "HirA",
+        "original": "892",
+        "fresh": "891"
+      },
+      {
+        "key": [
+          "04",
+          "5132",
+          "A00",
+          "2019",
+          "3"
+        ],
+        "field": "HirN",
+        "original": "866",
+        "fresh": "864"
+      },
+      {
+        "key": [
+          "04",
+          "5132",
+          "A00",
+          "2019",
+          "3"
+        ],
+        "field": "version",
+        "original": "QWI_F AZ 04 2004:1-2025:4 V4.14.0 R2026Q3 qwipu_az_20260804_1638",
+        "fresh": "QWI_F AZ 04 2004:1-2025:4 V4.14.0 R2026Q4 qwipu_az_20261118_1702"
+      },
+      {
+        "key": [
+          "04",
+          "5132",
+          "A00",
+          "2019",
+          "4"
+        ],
+        "field": "EarnS",
+        "original": "9155",
+        "fresh": "9156"
+      }
+    ],
+    "all_records_and_fields_match": false,
+    "unchanged_release_states": [
+      "01",
+      "06",
+      "10",
+      "12",
+      "13",
+      "16",
+      "18",
+      "19",
+      "20",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "31",
+      "32",
+      "33",
+      "34",
+      "37",
+      "38",
+      "40",
+      "42",
+      "46",
+      "47",
+      "48",
+      "49",
+      "50",
+      "56"
+    ],
+    "same_release_data_mismatches": [
+      {
+        "state": "40",
+        "differences": 535
+      }
+    ],
+    "updated_release_states": [
+      {
+        "state": "04",
+        "data_field_differences": 455,
+        "original_version": [
+          "QWI_F AZ 04 2004:1-2025:4 V4.14.0 R2026Q3 qwipu_az_20260804_1638"
+        ],
+        "fresh_version": [
+          "QWI_F AZ 04 2004:1-2025:4 V4.14.0 R2026Q4 qwipu_az_20261118_1702"
+        ]
+      },
+      {
+        "state": "05",
+        "data_field_differences": 341,
+        "original_version": [
+          "QWI_F AR 05 2002:3-2025:4 V4.14.0 R2026Q3 qwipu_ar_20260804_1640"
+        ],
+        "fresh_version": [
+          "QWI_F AR 05 2002:3-2026:1 V4.14.0 R2026Q4 qwipu_ar_20261118_1658"
+        ]
+      },
+      {
+        "state": "08",
+        "data_field_differences": 678,
+        "original_version": [
+          "QWI_F CO 08 1993:2-2025:4 V4.14.0 R2026Q3 qwipu_co_20260805_1431"
+        ],
+        "fresh_version": [
+          "QWI_F CO 08 1993:2-2026:1 V4.14.0 R2026Q4 qwipu_co_20261118_1705"
+        ]
+      },
+      {
+        "state": "09",
+        "data_field_differences": 485,
+        "original_version": [
+          "QWI_F CT 09 1996:1-2025:4 V4.14.0 R2026Q3 qwipu_ct_20260824_1422"
+        ],
+        "fresh_version": [
+          "QWI_F CT 09 1996:1-2026:1 V4.14.0 R2026Q4 qwipu_ct_20261118_1708"
+        ]
+      },
+      {
+        "state": "15",
+        "data_field_differences": 534,
+        "original_version": [
+          "QWI_F HI 15 1995:4-2025:4 V4.14.0 R2026Q3 qwipu_hi_20260805_1537"
+        ],
+        "fresh_version": [
+          "QWI_F HI 15 1995:4-2026:1 V4.14.0 R2026Q4 qwipu_hi_20261120_2353"
+        ]
+      },
+      {
+        "state": "17",
+        "data_field_differences": 611,
+        "original_version": [
+          "QWI_F IL 17 1993:2-2025:4 V4.14.0 R2026Q3 qwipu_il_20260811_0952"
+        ],
+        "fresh_version": [
+          "QWI_F IL 17 1993:2-2026:1 V4.14.0 R2026Q4 qwipu_il_20261120_1813"
+        ]
+      },
+      {
+        "state": "21",
+        "data_field_differences": 566,
+        "original_version": [
+          "QWI_F KY 21 2001:1-2025:4 V4.14.0 R2026Q3 qwipu_ky_20260806_1154"
+        ],
+        "fresh_version": [
+          "QWI_F KY 21 2001:1-2026:1 V4.14.0 R2026Q4 qwipu_ky_20261120_2047"
+        ]
+      },
+      {
+        "state": "22",
+        "data_field_differences": 518,
+        "original_version": [
+          "QWI_F LA 22 1995:1-2025:4 V4.14.0 R2026Q3 qwipu_la_20260817_1059"
+        ],
+        "fresh_version": [
+          "QWI_F LA 22 1995:1-2026:1 V4.14.0 R2026Q4 qwipu_la_20261112_0945"
+        ]
+      },
+      {
+        "state": "30",
+        "data_field_differences": 435,
+        "original_version": [
+          "QWI_F MT 30 1993:1-2025:4 V4.14.0 R2026Q3 qwipu_mt_20260824_1624"
+        ],
+        "fresh_version": [
+          "QWI_F MT 30 1993:1-2026:1 V4.14.0 R2026Q4 qwipu_mt_20261112_1135"
+        ]
+      },
+      {
+        "state": "35",
+        "data_field_differences": 507,
+        "original_version": [
+          "QWI_F NM 35 1995:3-2025:4 V4.14.0 R2026Q3 qwipu_nm_20260825_1049"
+        ],
+        "fresh_version": [
+          "QWI_F NM 35 1995:3-2026:1 V4.14.0 R2026Q4 qwipu_nm_20261120_2234"
+        ]
+      },
+      {
+        "state": "36",
+        "data_field_differences": 701,
+        "original_version": [
+          "QWI_F NY 36 2000:1-2025:4 V4.14.0 R2026Q3 qwipu_ny_20260825_1103"
+        ],
+        "fresh_version": [
+          "QWI_F NY 36 2000:1-2026:1 V4.14.0 R2026Q4 qwipu_ny_20261120_1815"
+        ]
+      },
+      {
+        "state": "39",
+        "data_field_differences": 648,
+        "original_version": [
+          "QWI_F OH 39 2000:1-2025:4 V4.14.0 R2026Q3 qwipu_oh_20260811_0954"
+        ],
+        "fresh_version": [
+          "QWI_F OH 39 2000:1-2026:1 V4.14.0 R2026Q4 qwipu_oh_20261112_1255"
+        ]
+      },
+      {
+        "state": "41",
+        "data_field_differences": 615,
+        "original_version": [
+          "QWI_F OR 41 1991:1-2025:4 V4.14.0 R2026Q3 qwipu_or_20260811_1649"
+        ],
+        "fresh_version": [
+          "QWI_F OR 41 1991:1-2026:1 V4.14.0 R2026Q4 qwipu_or_20261112_1458"
+        ]
+      },
+      {
+        "state": "44",
+        "data_field_differences": 142,
+        "original_version": [
+          "QWI_F RI 44 1995:1-2025:4 V4.14.0 R2026Q3 qwipu_ri_20260811_1000"
+        ],
+        "fresh_version": [
+          "QWI_F RI 44 1995:1-2026:1 V4.14.0 R2026Q4 qwipu_ri_20261118_1711"
+        ]
+      },
+      {
+        "state": "45",
+        "data_field_differences": 576,
+        "original_version": [
+          "QWI_F SC 45 1998:1-2025:4 V4.14.0 R2026Q3 qwipu_sc_20260827_1144"
+        ],
+        "fresh_version": [
+          "QWI_F SC 45 1998:1-2026:1 V4.14.0 R2026Q4 qwipu_sc_20261120_2127"
+        ]
+      },
+      {
+        "state": "51",
+        "data_field_differences": 677,
+        "original_version": [
+          "QWI_F VA 51 1998:3-2025:4 V4.14.0 R2026Q3 qwipu_va_20260827_1146"
+        ],
+        "fresh_version": [
+          "QWI_F VA 51 1998:3-2026:1 V4.14.0 R2026Q4 qwipu_va_20261106_2156"
+        ]
+      },
+      {
+        "state": "53",
+        "data_field_differences": 610,
+        "original_version": [
+          "QWI_F WA 53 1990:1-2025:4 V4.14.0 R2026Q3 qwipu_wa_20260810_1027"
+        ],
+        "fresh_version": [
+          "QWI_F WA 53 1990:1-2026:1 V4.14.0 R2026Q4 qwipu_wa_20261112_1640"
+        ]
+      },
+      {
+        "state": "54",
+        "data_field_differences": 426,
+        "original_version": [
+          "QWI_F WV 54 1997:1-2025:4 V4.14.0 R2026Q3 qwipu_wv_20260827_1225"
+        ],
+        "fresh_version": [
+          "QWI_F WV 54 1997:1-2026:1 V4.14.0 R2026Q4 qwipu_wv_20261107_0225"
+        ]
+      },
+      {
+        "state": "55",
+        "data_field_differences": 646,
+        "original_version": [
+          "QWI_F WI 55 1990:1-2025:4 V4.14.0 R2026Q3 qwipu_wi_20260827_1205"
+        ],
+        "fresh_version": [
+          "QWI_F WI 55 1990:1-2026:1 V4.14.0 R2026Q4 qwipu_wi_20261107_0009"
+        ]
+      }
+    ]
+  },
+  "fresh_analysis_sensitivity": {
+    "eligible_states": 35,
+    "same_state_sample": true,
+    "equal_state_mean_gap_logpoints": -14.719907586755042,
+    "old_mean_gap_logpoints": -14.697970811949254,
+    "negative_gap_states": 34,
+    "mean_young_growth_pct": -38.57705799503329,
+    "mean_older_growth_pct": -28.94067764183439,
+    "maximum_state_gap_revision_logpoints": 1.7987575038352084,
+    "largest_revised_state": "Colorado",
+    "fresh_mean_gap_hc3_se": 1.8269011905187784
+  },
+  "caution": "Fresh records differ for updated releases and for Oklahoma despite an unchanged release string. Original data and presentation were preserved. External comparison supports source provenance and similar findings, not exact agreement for every original record or error-free administrative records."
+}

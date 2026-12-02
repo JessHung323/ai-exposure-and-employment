@@ -1,0 +1,48 @@
+{
+  "n": 204,
+  "ai_coefficient": 2.902975569345289,
+  "hc3_se": 1.5923868602754558,
+  "approx_95_ci": [
+    -0.23704606699613961,
+    6.042997205686718
+  ],
+  "approx_p_value": 0.06979123524434146,
+  "linear_training_r2": 0.0325323826992413,
+  "linear_cv_rmse_pp": 16.78015034604769,
+  "controls_cv_rmse_pp": 16.858866844386657,
+  "mean_cv_rmse_pp": 16.862193948581172,
+  "cv_rmse_reduction_vs_controls_pct": 0.4669145267327149,
+  "ai_exposure_sample_sd": 1.0423721004974682,
+  "ai_coefficient_per_sample_sd": 3.0259807419112827,
+  "industries_with_negative_employment_change": 71,
+  "high_influence_count_cook_4_over_n": 6,
+  "source_issue_sensitivity": {
+    "n": 199,
+    "listed_issue_codes": [
+      "4821",
+      "4853",
+      "3341",
+      "5511",
+      "5211",
+      "5221"
+    ],
+    "excluded_industry_codes": [
+      "3341",
+      "4821",
+      "4853",
+      "5211",
+      "5511"
+    ],
+    "ai_coefficient": 1.598875905182864,
+    "hc3_se": 0.7791529763293811,
+    "approx_95_ci": [
+      0.062227248708193406,
+      3.135524561657535
+    ],
+    "selection": "all documented coverage/recoding concerns in data/source_issues.csv; exploratory"
+  },
+  "leave_one_out_ai_coefficient_range": [
+    1.5038152039463892,
+    3.1892062761065474
+  ]
+}

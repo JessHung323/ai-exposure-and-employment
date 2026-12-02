@@ -1,0 +1,51 @@
+state_fips,state,included,reason
+01,Alabama,True,"complete, valid source cells"
+02,Alaska,False,missing required age/industry/year/quarter cells (0/108); incomplete baseline earnings or all-age employment cells
+04,Arizona,True,"complete, valid source cells"
+05,Arkansas,False,HirN: 5 suppressed/unreliable cells
+06,California,True,"complete, valid source cells"
+08,Colorado,True,"complete, valid source cells"
+09,Connecticut,True,"complete, valid source cells"
+10,Delaware,False,HirN: 7 suppressed/unreliable cells
+12,Florida,True,"complete, valid source cells"
+13,Georgia,True,"complete, valid source cells"
+15,Hawaii,False,HirN: 8 suppressed/unreliable cells
+16,Idaho,True,"complete, valid source cells"
+17,Illinois,True,"complete, valid source cells"
+18,Indiana,True,"complete, valid source cells"
+19,Iowa,True,"complete, valid source cells"
+20,Kansas,True,"complete, valid source cells"
+21,Kentucky,True,"complete, valid source cells"
+22,Louisiana,True,"complete, valid source cells"
+23,Maine,False,HirN: 6 suppressed/unreliable cells
+24,Maryland,True,"complete, valid source cells"
+25,Massachusetts,True,"complete, valid source cells"
+26,Michigan,False,missing required age/industry/year/quarter cells (36/108); incomplete baseline earnings or all-age employment cells
+27,Minnesota,True,"complete, valid source cells"
+28,Mississippi,False,HirN: 4 suppressed/unreliable cells
+29,Missouri,True,"complete, valid source cells"
+30,Montana,False,HirN: 11 suppressed/unreliable cells
+31,Nebraska,True,"complete, valid source cells"
+32,Nevada,True,"complete, valid source cells"
+33,New Hampshire,True,"complete, valid source cells"
+34,New Jersey,True,"complete, valid source cells"
+35,New Mexico,False,HirN: 3 suppressed/unreliable cells
+36,New York,True,"complete, valid source cells"
+37,North Carolina,True,"complete, valid source cells"
+38,North Dakota,False,HirN: 9 suppressed/unreliable cells
+39,Ohio,True,"complete, valid source cells"
+40,Oklahoma,True,"complete, valid source cells"
+41,Oregon,True,"complete, valid source cells"
+42,Pennsylvania,True,"complete, valid source cells"
+44,Rhode Island,False,HirN: 3 suppressed/unreliable cells
+45,South Carolina,True,"complete, valid source cells"
+46,South Dakota,False,HirN: 22 suppressed/unreliable cells; EarnS: 2 suppressed/unreliable cells; EmpS: 2 suppressed/unreliable cells
+47,Tennessee,True,"complete, valid source cells"
+48,Texas,True,"complete, valid source cells"
+49,Utah,True,"complete, valid source cells"
+50,Vermont,False,HirN: 9 suppressed/unreliable cells
+51,Virginia,True,"complete, valid source cells"
+53,Washington,True,"complete, valid source cells"
+54,West Virginia,False,HirN: 8 suppressed/unreliable cells
+55,Wisconsin,True,"complete, valid source cells"
+56,Wyoming,False,HirN: 22 suppressed/unreliable cells; EarnS: 1 suppressed/unreliable cells; EmpS: 5 suppressed/unreliable cells

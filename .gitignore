@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+build/
+*.o
+.slide-build/
+.chart-data-*/
+
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Exclude presentation files
+tech_hiring/presentation/
+*.pptx
+*.ppt
+*.pdf

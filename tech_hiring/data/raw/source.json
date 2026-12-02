@@ -1,0 +1,11 @@
+{
+  "source": "US Census Bureau LED Extraction Tool, original unmodified ZIP",
+  "request_id": "50f85fe0724648d8a23f990ff5b00547",
+  "download_url": "https://ledextract.ces.census.gov/request/50f85fe0724648d8a23f990ff5b00547.zip",
+  "request_file": "extract_request.json",
+  "retrieved_utc": "2026-11-13T18:30:02.232326+00:00",
+  "sha256": "4150203dd316b577daaf5b93ba62bec66a97e0a51eff6789f64b1fe25d9328ec",
+  "bytes": 117355,
+  "schema_documentation": "https://lehd.ces.census.gov/data/schema/latest/lehd_public_use_schema.html",
+  "indicator_documentation": "https://lehd.ces.census.gov/doc/QWI_101.pdf"
+}

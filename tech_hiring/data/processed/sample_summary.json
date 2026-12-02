@@ -1,0 +1,23 @@
+{
+  "source_rows": 6960,
+  "eligible_states": 35,
+  "requested_states": 50,
+  "years": [
+    2019,
+    2022,
+    2024
+  ],
+  "industries": [
+    "5132",
+    "5182",
+    "5415"
+  ],
+  "younger_age": "22\u201324",
+  "older_age": "35\u201354",
+  "primary_measure": "HirN: new hires excluding recalls",
+  "accepted_status_flags": [
+    "1",
+    "6"
+  ],
+  "outcome_units": "young-minus-older hiring log-growth gap, in log points"
+}

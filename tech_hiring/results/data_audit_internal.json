@@ -1,0 +1,22 @@
+{
+  "scope": "Internal source-to-analysis reproduction, not independent source authentication or Census accuracy certification",
+  "archive_integrity": "pass",
+  "matches_original_recorded_sha256": true,
+  "source_records": 6960,
+  "duplicate_source_keys": 0,
+  "source_filters": "pass",
+  "release_metadata_lines": 50,
+  "independently_reproduced_eligible_states": 35,
+  "excluded_requested_states": 15,
+  "numeric_field_comparisons": 560,
+  "maximum_absolute_numeric_difference": 0.0,
+  "all_numeric_comparisons_passed": true,
+  "california_spot_check": {
+    "young_2022": 17699.0,
+    "young_2024": 10288.0,
+    "older_2022": 83361.0,
+    "older_2024": 60728.0,
+    "hiring_growth_gap_logpoints": -22.57542759334884
+  },
+  "external_reextraction_comparison": "not yet performed in this audit"
+}
