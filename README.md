@@ -2,7 +2,7 @@
 
 **New focused follow-up:** [Tech hiring by age](tech_hiring/README.md) compares new hiring for ages 22–24 and 35–54 across 35 complete states. Its C implementation, standalone Colab notebook, source extract, report, and figures are in `tech_hiring/`. It answers a different descriptive question; the original analysis below remains intact.
 
-STATS 202A final project. **All regression fitting and prediction are implemented in C11.** Google Colab provides the Python notebook interface, GCC compiler, data preparation, and plots. A CPU runtime is sufficient; no GPU or paid service is needed.
+**All regression fitting and prediction are implemented in C11.** Google Colab provides the Python notebook interface, GCC compiler, data preparation, and plots. A CPU runtime is sufficient; no GPU or paid service is needed.
 
 **Question:** Do U.S. industries more exposed to language-model AI experience slower employment growth between 2022 and 2025?
 
